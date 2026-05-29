@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Proyecto Final Aplicaciones Moviles</string>
+    <string name="title_activity_juego">JuegoActivity</string>
+    <string name="title_activity_scores">ScoresActivity</string>
+    <string name="title_activity_reglas">ReglasActivity</string>
+    <string name="title_activity_ajustes">AjustesActivity</string>
+</resources>
